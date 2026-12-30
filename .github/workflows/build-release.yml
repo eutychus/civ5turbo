@@ -61,6 +61,7 @@ jobs:
         with:
           name: civ5turbo-linux-mingw
           if-no-files-found: error
+          retention-days: 3
           path: |
             dist/lua51_Win32.dll
             dist/civ5_bench_harness.exe
@@ -102,6 +103,7 @@ jobs:
         with:
           name: civ5turbo-windows-msvc
           if-no-files-found: error
+          retention-days: 3
           path: |
             dist/lua51_Win32.dll
             dist/civ5_bench_harness.exe
